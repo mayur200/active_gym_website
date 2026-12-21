@@ -266,3 +266,12 @@
   .trial-grid { grid-template-columns: 1fr; }
   .trial-info { display: none; }
 }
+
+.plans-grid-4 { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.plans-grid-5 { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+/* 5-card pricing grid */
+.plans-grid-5 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 1.25rem;
+}
