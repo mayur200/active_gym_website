@@ -47,18 +47,3 @@ const observer = new IntersectionObserver((entries) => {
   });
 }, { threshold: 0.1 });
 document.querySelectorAll('.animate-up').forEach(el => observer.observe(el));
-
-// Trial form → WhatsApp
-const trialForm = document.getElementById('trialForm');
-if (trialForm) {
-  trialForm.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const name  = document.getElementById('name').value.trim();
-    const phone = document.getElementById('phone').value.trim();
-    const goal  = document.getElementById('goal').value;
-    const msg = `Hi, I want to book a free trial at Active Gym!%0AName: ${encodeURIComponent(name)}%0APhone: ${encodeURIComponent(phone)}%0AGoal: ${encodeURIComponent(goal || 'Not specified')}`;
-    window.open(`https://wa.me/919769055740?text=${msg}`, '_blank');
-  });
-}
-
-
